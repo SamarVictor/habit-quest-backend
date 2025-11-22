@@ -1,0 +1,16 @@
+.
+├── DEPLOY_GUIDE.md
+├── DEPLOY_GUIDE.pdf
+├── Dockerfile
+├── ESTRUTURA_PROJETO.txt
+├── README.md
+├── docker-compose.yml
+├── pom.xml
+└── src
+    └── main
+        ├── java
+        │   └── com
+        └── resources
+            └── application.yml
+
+6 directories, 8 files
